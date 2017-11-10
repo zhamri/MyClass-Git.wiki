@@ -9,33 +9,33 @@ _**Listing Remote Branch**_
 ---
 _**Creating New Branch**_
 ```
-$ git branch <branch_name>
+  $ git branch <branch_name>
 
 eg:
-$ git branch stiw3054
+  $ git branch stiw3054
 ```
 _**Rename Current Branch**_
 ```
-$ git branch -m <branch_name>
+  $ git branch -m <branch_name>
 
 eg:
-$ git branch -m stiw3054-RT
+  $ git branch -m stiw3054-RT
 ```
 
 _**Delete Local Branch**_
 ```
-$ git branch -d <branch_name>
+  $ git branch -d <branch_name>
 
 eg:
-$ git branch -d stiw3054-RT
+  $ git branch -d stiw3054-RT
 ```
 
 _**Delete Remote Branch**_
 ```
-$ git push <remote_name> --delete <branch_name>
+  $ git push <remote_name> --delete <branch_name>
 
 e.g:
-$ git push https://zhamri@github.com/zhamri/STIW3054-RT-Programming.git --delete Exercise08
+  $ git push https://zhamri@github.com/zhamri/STIW3054-RT-Programming.git --delete Exercise08
 ```
 
 ---
