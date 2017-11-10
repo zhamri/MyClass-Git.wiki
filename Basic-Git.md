@@ -8,10 +8,6 @@ _**Check Git Status**_
 `$ git status --short`  
 `$ git status --long`   
 
-_**Display Git Log**_  
-`$ git log`  
-`$ git log --pretty=oneline`
-
 ---
 _**Getting Help**_ 
 ```
