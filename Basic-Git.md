@@ -35,6 +35,7 @@ _**Add New File(s) to Local Repository**_
 eg:
 + $ git add README.md
 - $ git add .
++ $ git add *.java
 ```
 _**Commit Changes**_
 ```
