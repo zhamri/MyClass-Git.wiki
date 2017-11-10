@@ -17,3 +17,4 @@ $ git config --global alias.hist "log --oneline --graph --decorate --all"
 ```
 ---
 #### References:
+https://git-scm.com/docs/git-config
