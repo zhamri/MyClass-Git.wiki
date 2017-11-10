@@ -16,7 +16,7 @@ _**Create/Update an alias**_
 $ git config --global alias.hist "log --oneline --graph --decorate --all"
 ```
 
-_**Test the Git default editor**_
+_**Test Git default editor**_
 ```
 $ git config --global -e
 ```
