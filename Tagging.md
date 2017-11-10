@@ -18,7 +18,7 @@ _**Create annotated Tags**_
   $ git tag -a <tag_name> -m "<tag_message>"
 
 eg: 
-  $ git tag -a v1.0 -m "Version 1.4"
+  $ git tag -a v1.0 -m "Version 1.0"
 ```
 _**Tag later**_
 ```
