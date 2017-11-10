@@ -11,6 +11,14 @@ _**Display Git Log**_
 `$ git log --pretty=oneline`
 
 ---
+_**Getting Help**_ 
+```
+  $ git help <verb>
+
+eg:
+  $ git help config
+```
+
 _**Create New Git Local Repository**_
 ```diff
   $ git init <repository_name>
