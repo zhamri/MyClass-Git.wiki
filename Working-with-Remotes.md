@@ -20,3 +20,14 @@ _**Clone an Existing Remote Repository**_
 eg:
   $ git clone https://github.com/zhamri/MyClass-Git.git
 ```
+_**Fetching from Your Remotes**_
+```
+  $ git fetch <remote>
+
+eg:
+  $ git fetch origin
+```
+_**Pulling from Your Remotes**_
+```
+  $ git pull
+```
