@@ -1,22 +1,22 @@
 ### How to:
 
-_**Create aliases**_  
+_**Listing All Aliases**_  
+```
+  $ git config --get-regexp alias
+```
+---
+_**Creating Aliases**_  
 ```
   $ git config --global alias.st status
   $ git config --global alias.last 'log -1 HEAD'
   $ git config --global alias.unstage 'reset HEAD '
 ```
-_**Use aliases**_  
+_**Using Aliases**_  
 ```
   $ git st
   $ git last
   $ git unstage <file_name>
 ```
-_**List all aliases**_  
-```
-  $ git config --get-regexp alias
-```
-
 
 ---
 #### References:
