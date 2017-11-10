@@ -15,6 +15,12 @@ _**Create/Update an alias**_
 ```
 $ git config --global alias.hist "log --oneline --graph --decorate --all"
 ```
+
+_**Test the Git default editor**_
+```
+$ git config --global -e
+```
+
 ---
 #### References:
 https://git-scm.com/docs/git-config
