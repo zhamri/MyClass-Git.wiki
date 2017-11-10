@@ -1,20 +1,20 @@
 ### How to:
 
-**List local branch**  
+_**Listing Local Branch**_  
 `$ git branch`
 
-**List remote branch**  
+_**Listing Remote Branch**_  
 `$ git remote show origin`   
  
 ---
-_**Create a new branch**_
+_**Creating New Branch**_
 ```
 $ git branch <branch_name>
 
 eg:
 $ git branch stiw3054
 ```
-_**Rename the current branch**_
+_**Rename Current Branch**_
 ```
 $ git branch -m <branch_name>
 
@@ -22,7 +22,7 @@ eg:
 $ git branch -m stiw3054-RT
 ```
 
-_**Delete local branch**_
+_**Delete Local Branch**_
 ```
 $ git branch -d <branch_name>
 
@@ -30,7 +30,7 @@ eg:
 $ git branch -d stiw3054-RT
 ```
 
-_**Delete remote branch**_
+_**Delete Remote Branch**_
 ```
 $ git push <remote_name> --delete <branch_name>
 
