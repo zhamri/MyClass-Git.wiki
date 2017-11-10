@@ -6,3 +6,6 @@
 #### List remote branch  
 `$ git remote show origin`
 
+### References:
+https://git-scm.com/docs/git-branch
+
