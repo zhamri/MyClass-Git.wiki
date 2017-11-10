@@ -7,7 +7,8 @@ _**Check Git Status**_
 `$ git status` 
 
 _**Display Git Log**_  
-`$ git log`
+`$ git log`  
+`$ git log --pretty=oneline`
 
 ---
 _**Create New Git Local Repository**_
