@@ -6,7 +6,6 @@ _**Create aliases**_
   $ git config --global alias.last 'log -1 HEAD'
   $ git config --global alias.unstage 'reset HEAD '
 ```
-
 _**Use aliases**_  
 ```
   $ git st
@@ -22,4 +21,5 @@ _**List all aliases**_
 ---
 #### References:
 https://git-scm.com/book/en/v2/Git-Basics-Git-Aliases  
-https://git-scm.com/docs/git-config
+https://git-scm.com/docs/git-config  
+[Advanced Examples](http://durdn.com/blog/2012/11/22/must-have-git-aliases-advanced-examples/ "Advanced Examples")
