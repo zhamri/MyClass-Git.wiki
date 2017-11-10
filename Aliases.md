@@ -13,7 +13,13 @@ _**Use aliases**_
   $ git last
   $ git unstage <file_name>
 ```
+_**List all aliases**_  
+```
+  $ git config --get-regexp alias
+```
+
 
 ---
 #### References:
+https://git-scm.com/book/en/v2/Git-Basics-Git-Aliases  
 https://git-scm.com/docs/git-config
