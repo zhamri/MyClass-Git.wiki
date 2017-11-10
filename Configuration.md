@@ -5,18 +5,18 @@
 
 ---
 
-_**Add/Update user name and email**_
+_**Add/Update User Name and Email**_
 ```
 $ git config --global user.name "Zhamri Che Ani"
 $ git config --global user.email "zhamri@gmail.com"
 ```
 
-_**Create/Update an alias**_
+_**Create/Update Alias**_
 ```
 $ git config --global alias.hist "log --oneline --graph --decorate --all"
 ```
 
-_**Test Git default editor**_
+_**Test Git Default Editor**_
 ```
 $ git config --global -e
 ```
