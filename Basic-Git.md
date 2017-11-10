@@ -40,8 +40,15 @@ _**Commit Changes**_
   $ git commit -m "<commit_message>"
 
 eg:
-  $ git add -m "Version 1.0"
+  $ git commit -m "Version 1.0"
 ```
+_**Amending Your Last Commit**_
+```
+  $ git commit -m 'initial commit'
+  $ git add forgotten_file.java
+  $ git commit --amend
+```
+
 _**Clone an Existing Repository**_
 ```
   $ git git clone <url>
