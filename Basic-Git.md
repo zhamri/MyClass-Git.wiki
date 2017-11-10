@@ -1,38 +1,38 @@
 ### How to:
 
-**Check Git version**  
+_**Check Git Version**_  
 `$ git version`
 
-**Check Git status**  
+_**Check Git Status**_  
 `$ git status` 
 
-**Display Git log**  
+_**Display Git Log**_  
 `$ git log`
 
 ---
-_**Create new Git local repository**_
+_**Create New Git Local Repository**_
 ```diff
-$ git init <repository_name>
+  $ git init <repository_name>
 
 eg:
 + $ git init demo
 - $ git init . 
 ```
 
-_**Add new file(s) to local repository**_
+_**Add New File(s) to Local Repository**_
 ```diff
-$ git add <file_name>
+  $ git add <file_name>
 
 eg:
 + $ git add README.md
-- $ git init .
+- $ git add .
 ```
-_**Commit changes**_
+_**Commit Changes**_
 ```
-$ git commit -m "<commit_message>"
+  $ git commit -m "<commit_message>"
 
 eg:
-$ git add -m "Version 1.0"
+  $ git add -m "Version 1.0"
 ```
 ---
 #### References:
