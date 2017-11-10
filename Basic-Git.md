@@ -49,14 +49,6 @@ _**Amending Your Last Commit**_
   $ git commit --amend
 ```
 
-_**Clone an Existing Repository**_
-```
-  $ git git clone <url>
-
-eg:
-  $ git clone https://github.com/zhamri/MyClass-Git.git
-```
-
 ---
 #### References:
 https://git-scm.com/docs/git  
