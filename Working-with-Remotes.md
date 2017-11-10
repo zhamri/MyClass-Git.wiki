@@ -31,3 +31,22 @@ _**Pulling from Your Remotes**_
 ```
   $ git pull
 ```
+_**Pushing to Your Remotes**_
+```
+  $ git push <remote> <branch>
+
+eg:
+  $ git push origin master
+```
+_**Inspecting a Remote**_
+```
+  $ git remote show <remote>
+
+eg:
+  $ git remote show origin
+```
+_**Renaming and Removing Remotes**_
+```
+  $ git remote rename stiw3054 stiw3054-RT
+  $ git remote remove stiw3054-RT
+```
