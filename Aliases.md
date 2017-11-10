@@ -1,9 +1,8 @@
 ### How to:
 
 _**Listing All Aliases**_  
-```
-  $ git config --get-regexp alias
-```
+`  $ git config --get-regexp alias`
+
 ---
 _**Creating Aliases**_  
 ```
