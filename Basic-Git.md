@@ -4,7 +4,9 @@ _**Check Git Version**_
 `$ git version`
 
 _**Check Git Status**_  
-`$ git status` 
+`$ git status`  
+`$ git status --short`  
+`$ git status --long`   
 
 _**Display Git Log**_  
 `$ git log`  
@@ -44,6 +46,14 @@ _**Commit Changes**_
 eg:
   $ git add -m "Version 1.0"
 ```
+_**Clone an Existing Repository**_
+```
+  $ git git clone <url>
+
+eg:
+  $ git clone https://github.com/zhamri/MyClass-Git.git
+```
+
 ---
 #### References:
 https://git-scm.com/docs/git  
