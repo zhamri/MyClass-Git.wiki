@@ -1,19 +1,19 @@
 ### How to:
 
-* **List local branch**  
+**List local branch**  
 `$ git branch`
 
-* **List remote branch**  
+**List remote branch**  
 `$ git remote show origin`  
 
-* **Create a new branch**
+_**Create a new branch**_
 ```
 $ git branch <branch_name>
 
 eg:
 $ git branch stiw3054
 ```
-* **Rename the current branch**
+_**Rename the current branch**_
 ```
 $ git branch -m <branch_name>
 
