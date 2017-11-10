@@ -1,6 +1,6 @@
 ### How to:
 
-**List all Git Configuration**  
+**List Git Configuration**  
 `$ git config --global --list`
 
 ---
