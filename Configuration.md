@@ -7,21 +7,21 @@
 
 _**Add/Update User Name and Email**_
 ```
-$ git config --global user.name "Zhamri Che Ani"
-$ git config --global user.email "zhamri@gmail.com"
+  $ git config --global user.name "Zhamri"
+  $ git config --global user.email "user@gmail.com"
 ```
 
 _**Create/Update Alias**_
 ```
-$ git config --global alias.hist "log --oneline --graph --decorate --all"
+  $ git config --global alias.hist "log --oneline --graph --decorate --all"
 ```
 _**Setting TextMate & git**_
 ```
-git config --global core.editor "mate -w"
+  $ git config --global core.editor "mate -w"
 ```
 _**Test Git Default Editor**_
 ```
-$ git config --global -e
+  $ git config --global -e
 ```
 
 ---
