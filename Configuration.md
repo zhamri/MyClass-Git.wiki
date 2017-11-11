@@ -15,7 +15,10 @@ _**Create/Update Alias**_
 ```
 $ git config --global alias.hist "log --oneline --graph --decorate --all"
 ```
-
+_**Setting TextMate & git**_
+```
+git config --global core.editor "mate -w"
+```
 _**Test Git Default Editor**_
 ```
 $ git config --global -e
