@@ -38,4 +38,5 @@ _**Test Git Default Editor**_
 ---
 #### References:
 https://git-scm.com/docs/git-config  
-https://help.github.com/articles/associating-text-editors-with-git/
+https://help.github.com/articles/associating-text-editors-with-git/  
+http://www.sublimetext.com/docs/3/osx_command_line.html
