@@ -18,15 +18,15 @@ _**Create/Update Alias**_
 
 ---
 ### Associating Text Editors with Git
-_**Using TextMate as your editor**_
+_**Using `TextMate` as your editor**_
 ```
   $ git config --global core.editor "mate -w"
 ```
-_**Using Atom as your editor**_
+_**Using `Atom` as your editor**_
 ```
   $ git config --global core.editor "atom --wait"
 ```
-_**Using Sublime Text as your editor**_
+_**Using `Sublime Text` as your editor**_
 ```
   $ git config --global core.editor "subl -n -w"
 ```
