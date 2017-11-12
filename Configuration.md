@@ -25,10 +25,20 @@ _**Using `TextMate` as your editor**_
 _**Using `Atom` as your editor**_
 ```
   $ git config --global core.editor "atom --wait"
+
+  # For Windows users:
+  $ git config --global core.editor "\"C:\Users\<your username>\AppData\Local\atom\atom.exe\""
 ```
 _**Using `Sublime Text` as your editor**_
 ```
   $ git config --global core.editor "subl -n -w"
+```
+_**Using `Notepad++` as your editor**_
+```
+  # For Windows users:
+  $ git config --global core.editor "\"c:\Program Files\Notepad++\notepad++.exe\""
+  # or
+  $ git config --global core.editor "\"c:\Program Files\Notepad++\notepad++.exe\" %*"
 ```
 _**Test Git Default Editor**_
 ```
@@ -37,6 +47,7 @@ _**Test Git Default Editor**_
 
 ---
 #### References:
-https://git-scm.com/docs/git-config  
-https://help.github.com/articles/associating-text-editors-with-git/  
-http://www.sublimetext.com/docs/3/osx_command_line.html
+1. https://git-scm.com/docs/git-config  
+1. https://help.github.com/articles/associating-text-editors-with-git/  
+1. http://www.sublimetext.com/docs/3/osx_command_line.html  
+1. https://stackoverflow.com/questions/10564/how-can-i-set-up-an-editor-to-work-with-git-on-windows
