@@ -6,11 +6,12 @@ _**Show the Stored URLs**_
 
 ---
 _**Adding Remote Repositories**_
-```
-  $ git remote add <short_name> <url>
+```diff
+  $ git remote add <remote_short_name> <url>
 
 eg:
-  $ git remote add myclass https://github.com/zhamri/MyClass-Git.git
++  $ git remote add origin https://github.com/zhamri/MyClass-Git.git
+-  $ git remote add myclass https://github.com/zhamri/MyClass-Git.git
 ```
 
 _**Clone an Existing Remote Repository**_
@@ -21,29 +22,32 @@ eg:
   $ git clone https://github.com/zhamri/MyClass-Git.git
 ```
 _**Fetching from Your Remotes**_
-```
-  $ git fetch <remote>
+```diff
+  $ git fetch <remote_short_name>
 
 eg:
-  $ git fetch origin
++  $ git fetch origin
+-  $ git fetch myclass
 ```
 _**Pulling from Your Remotes**_
 ```
   $ git pull
 ```
 _**Pushing to Your Remotes**_
-```
-  $ git push <remote> <branch>
+```diff
+  $ git push <remote_short_name> <branch_name>
 
 eg:
-  $ git push origin master
++  $ git push origin master
+-  $ git push myclass master
 ```
 _**Inspecting a Remote**_
-```
-  $ git remote show <remote>
+```diff
+  $ git remote show <remote_short_name>
 
 eg:
-  $ git remote show origin
++  $ git remote show origin
+-  $ git remote show myclass
 ```
 _**Renaming and Removing Remotes**_
 ```
