@@ -49,8 +49,22 @@ eg:
 +  $ git remote show origin
 -  $ git remote show myclass
 ```
-_**Renaming and Removing Remotes**_
+_**Renaming Remotes**_
 ```
+  $ git remote rename <old_remote_short_name> <new_remote_short_name>
+
+eg:
   $ git remote rename stiw3054 stiw3054-RT
-  $ git remote remove stiw3054-RT
 ```
+_**Deleting/Removing Remotes**_
+```diff
+  $ git remote remove <remote_short_name>
+
++  $ git remote remove stiw3054-RT
+-  $ git remote rm stiw3054-RT
+```
+
+---
+#### References:
+https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes  
+https://help.github.com/articles/removing-a-remote/  
