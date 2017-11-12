@@ -1,4 +1,16 @@
 ### How to:
+_**Listing Remote Branches**_  
+`$ git remote`
+
+_**Showing Remote Branches**_  
+```
+  $ git remote show <remote_short_name>
+
+eg: 
+  $ git remote show origin   
+```
+ 
+---
 
 _**Tracking a Remote Branch**_
 > Scenario 1: Let's say one of your colleagues has already started and published a branch on your remote server. You now want to start working on that topic too.
