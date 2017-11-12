@@ -1,5 +1,5 @@
 ### How to:
-_**Listing Remote Branches**_  
+_**Listing Remotes**_  
 `$ git remote`
 
 _**Showing Remote Branches**_  
