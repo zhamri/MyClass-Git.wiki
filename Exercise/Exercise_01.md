@@ -1,1 +1,1 @@
-### Go to Terminal
+### Go to Terminal 1
