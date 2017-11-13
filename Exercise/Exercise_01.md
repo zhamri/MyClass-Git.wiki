@@ -1,1 +1,5 @@
-### Go to Terminal 1
+### Software Engineering
+
+## <Objecktif>
+1. contoh1
+1. contoh2
