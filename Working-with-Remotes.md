@@ -63,6 +63,13 @@ _**Deleting/Removing Remotes**_
 +  $ git remote remove stiw3054-RT
 -  $ git remote rm stiw3054-RT
 ```
+_**Setting Upstream**_
+```
+  $ git push --set-upstream <remote_name> <branch_name>
+
+eg:
+  $ git push --set-upstream origin master
+```
 
 ---
 #### References:
