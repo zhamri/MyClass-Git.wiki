@@ -1,1 +1,14 @@
-Welcome to the MyClass-Git wiki!
+### MyClass-Git wiki!
+
+---
+#### Example:
+
+##### How to clone a repo?
+
+> $ git clone https://github.com/zhamri/MyClass-Git.git
+
+##### How to push a file?
+
+> $ git add README.md  
+> $ git commit -m "Initial commit"  
+> $ git push -u origin master
