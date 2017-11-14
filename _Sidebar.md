@@ -1,4 +1,6 @@
 [Home](https://github.com/zhamri/MyClass-Git/wiki)  
+
+---
 [Configuration](https://github.com/zhamri/MyClass-Git/wiki/Configuration)  
 [Git Basics](https://github.com/zhamri/MyClass-Git/wiki/Git-Basics)  
 [Branching](https://github.com/zhamri/MyClass-Git/wiki/Branching)  
