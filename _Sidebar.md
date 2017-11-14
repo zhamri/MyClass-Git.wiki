@@ -4,6 +4,7 @@
 [Configuration](https://github.com/zhamri/MyClass-Git/wiki/Configuration)  
 [Git Basics](https://github.com/zhamri/MyClass-Git/wiki/Git-Basics)  
 [Branching](https://github.com/zhamri/MyClass-Git/wiki/Branching)  
+[Merging](https://github.com/zhamri/MyClass-Git/wiki/Merging)  
 [Viewing Logs](https://github.com/zhamri/MyClass-Git/wiki/Viewing-Logs)  
 [Tagging](https://github.com/zhamri/MyClass-Git/wiki/Tagging)  
 
