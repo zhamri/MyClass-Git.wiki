@@ -11,6 +11,13 @@ _**Add/Update User Name and Email**_
   $ git config --global user.email "user@gmail.com"
 ```
 
+_**Update User Password**_
+```
+$ git config --global credential.helper osxkeychain
+$ git push
+```
+>You'll then be prompted for your password again.
+
 _**Create/Update Alias**_
 ```
   $ git config --global alias.hist "log --oneline --graph --decorate --all"
