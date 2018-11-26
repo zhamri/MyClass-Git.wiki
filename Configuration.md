@@ -58,3 +58,4 @@ _**Test Git Default Editor**_
 1. https://help.github.com/articles/associating-text-editors-with-git/  
 1. http://www.sublimetext.com/docs/3/osx_command_line.html  
 1. https://stackoverflow.com/questions/10564/how-can-i-set-up-an-editor-to-work-with-git-on-windows
+1. https://stackoverflow.com/questions/20195304/how-do-i-update-the-password-for-git
