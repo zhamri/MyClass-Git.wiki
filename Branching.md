@@ -1,7 +1,8 @@
 ### How to:
 
 _**Listing Local Branch**_  
-`$ git branch`
+`$ git branch`  
+`$ git branch -a`
 
 _**Switching between Local Branch**_  
 `$ git checkout branch1`  
