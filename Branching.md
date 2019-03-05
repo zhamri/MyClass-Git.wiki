@@ -3,6 +3,10 @@
 _**Listing Local Branch**_  
 `$ git branch`
 
+_**Switching between Local Branch**_  
+`$ git checkout branch1`  
+`$ git checkout -b newBranch`
+
 _**Listing Remote Branch**_  
 `$ git remote show origin`   
  
