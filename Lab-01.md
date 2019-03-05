@@ -22,7 +22,7 @@
 - [ ] VS Code
 - [ ] TextMate
 
-2. Configure the choosen Text Editor to link with Git. Refer the link below for the syntax.   
+2. Configure the chosen Text Editor to link with Git. Refer the link below for the syntax.   
 https://github.com/zhamri/MyClass-Git/wiki/Configuration
 
 3. From Terminal/Command Prompt, test your default Text Editor by typing `git config --global -e`
