@@ -13,4 +13,7 @@
 * [Working with a Remote Branch](https://github.com/zhamri/MyClass-Git/wiki/Working-with-a-Remote-Branch)  
 
 ---
+* [LAB 01](https://github.com/zhamri/MyClass-Git/wiki/Lab-01)
+
+---
 * [tryGit](https://try.github.io/levels/1/challenges/1)
