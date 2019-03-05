@@ -40,6 +40,7 @@ _**Pushing to Your Remotes**_
 eg:
 +  $ git push origin master
 -  $ git push myclass master
+-  $ git push myclass master --tags
 ```
 _**Inspecting a Remote**_
 ```diff
