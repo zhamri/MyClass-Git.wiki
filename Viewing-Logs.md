@@ -8,6 +8,8 @@ _**Viewing the Commit History**_
   $ git log --pretty=oneline
   $ git log --pretty=format:"%h - %an, %ar : %s"
   $ git log --pretty=format:"%h %s" --graph
+  $ git log --oneline --graph --decorate --all
+  $ git hist --Readme.md
 ```
 _**Limiting Log Output**_  
 ```
