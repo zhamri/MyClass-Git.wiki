@@ -40,6 +40,10 @@ _**Using `Sublime Text` as your editor**_
 ```
   $ git config --global core.editor "subl -n -w"
 ```
+_**Using `VS Code` as your editor**_
+```
+  $ git config --global core.editor "code --wait"
+```
 _**Using `Notepad++` as your editor**_
 ```
   # For Windows users:
