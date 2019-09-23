@@ -18,4 +18,7 @@
 * [Lab03-RemoteRepo](https://github.com/zhamri/MyClass-Git/wiki/Lab-03)
 
 ---
+* [MyExample-01](https://github.com/zhamri/MyClass-Git/wiki/MyExample-01)
+
+---
 * [tryGit](https://try.github.io/levels/1/challenges/1)
