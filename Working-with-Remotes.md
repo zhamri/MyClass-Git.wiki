@@ -41,7 +41,14 @@ eg:
 +  $ git push origin master
 -  $ git push myclass master
 -  $ git push myclass master --tags
+
+  $ git push -u <remote_short_name> <branch_name>
+
+eg:
++  $ git push -u origin master
 ```
+>If you use -u in the command, it will remember your preferences for remote and branch and you can simply use the command git push next time.
+
 _**Inspecting a Remote**_
 ```diff
   $ git remote show <remote_short_name>
