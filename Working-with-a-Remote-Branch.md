@@ -28,6 +28,13 @@ eg:
   & git push -u origin MyNewBranch
 ```
 
+_**Cloning Remote Branches**_ 
+```
+$ git branch -a
+$ git checkout -b mvn-repo origin/mvn-repo
+```
+
+
 ---
 #### References:
 https://www.git-tower.com/learn/git/faq/track-remote-upstream-branch  
