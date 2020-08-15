@@ -3,6 +3,12 @@
 _**Check Git Version**_  
 `$ git version`
 
+### macOS Catalina
+```
+% git version
+git version 2.24.3 (Apple Git-128)
+```
+
 _**Check Git Status**_  
 `$ git status`  
 `$ git status --short`  
