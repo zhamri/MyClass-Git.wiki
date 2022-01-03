@@ -46,3 +46,6 @@ _**Sharing All Tags**_
 1. https://git-scm.com/book/en/v2/Git-Basics-Tagging  
 1. https://git-scm.com/docs/git-tag
 1. https://semver.org/
+1. https://github.com/facebook/react
+1. https://github.com/microsoft/vscode
+
