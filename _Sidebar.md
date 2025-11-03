@@ -6,7 +6,8 @@
 * [Branching](https://github.com/zhamri/MyClass-Git/wiki/Branching)  
 * [Merging](https://github.com/zhamri/MyClass-Git/wiki/Merging)  
 * [Viewing Logs](https://github.com/zhamri/MyClass-Git/wiki/Viewing-Logs)  
-* [Tagging](https://github.com/zhamri/MyClass-Git/wiki/Tagging)  
+* [Tagging](https://github.com/zhamri/MyClass-Git/wiki/Tagging) 
+* [Full-reset](https://github.com/zhamri/MyClass-Git/wiki/Full-reset) 
 
 ---
 * [Working with Remotes](https://github.com/zhamri/MyClass-Git/wiki/Working-with-Remotes)  
