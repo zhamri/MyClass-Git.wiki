@@ -11,3 +11,10 @@ git diff
 git reset --hard HEAD
 git clean -fd
 ```
+
+| Situation                           | Command                                   |
+| ----------------------------------- | ----------------------------------------- |
+| Undo uncommitted changes (all)      | `git restore .`                           |
+| Undo uncommitted changes (one file) | `git restore filename`                    |
+| Undo staged + unstaged changes      | `git restore --staged . && git restore .` |
+| Fully reset to last commit          | `git reset --hard HEAD`                   |
