@@ -11,7 +11,8 @@
 
 ---
 * [Working with Remotes](https://github.com/zhamri/MyClass-Git/wiki/Working-with-Remotes)  
-* [Working with a Remote Branch](https://github.com/zhamri/MyClass-Git/wiki/Working-with-a-Remote-Branch)  
+* [Working with a Remote Branch](https://github.com/zhamri/MyClass-Git/wiki/Working-with-a-Remote-Branch) 
+* [Clone Other Remote Branches](https://github.com/zhamri/MyClass-Git/wiki/Clone-Other-Remote-Branches) 
 * [Solve Inconsistency between Remote and Local Branch](https://github.com/zhamri/MyClass-Git/wiki/Solve-Inconsistency-between-Remote-and-Local-Branch)
 
 ---
