@@ -8,6 +8,7 @@
 * [Viewing Logs](https://github.com/zhamri/MyClass-Git/wiki/Viewing-Logs)  
 * [Tagging](https://github.com/zhamri/MyClass-Git/wiki/Tagging) 
 * [Full-reset](https://github.com/zhamri/MyClass-Git/wiki/Full-reset) 
+* [Untrack-env-file](https://github.com/zhamri/MyClass-Git/wiki/Untrack-env-file)
 
 ---
 * [Working with Remotes](https://github.com/zhamri/MyClass-Git/wiki/Working-with-Remotes)  
